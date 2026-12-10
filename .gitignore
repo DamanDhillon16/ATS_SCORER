@@ -1,10 +1,35 @@
+# Secrets (most important)
 .env
 .env.*
-backend/.env
-**/.env
 !.env.example
+
+# Python
 __pycache__/
-*.py[cod]
-logs/
+*.pyc
+venv/
+.venv/
+
+# Logs
+backend/logs/
 *.log
+
+# Fine-tuned model folder (too big for GitHub)
 ml_model/
+
+# Big model files (anywhere in the project)
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Big data files
+data/*.csv
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+
+# Frontend (React)
+node_modules/
+dist/
+build/
