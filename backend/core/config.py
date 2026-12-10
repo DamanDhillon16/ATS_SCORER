@@ -46,4 +46,8 @@ JD_SEMANTIC_WEIGHT = 0.4
 
 GROQ_API_KEY = os.getenv('GROQ_API_KEY', '')
 
+SUPABASE_URL = os.getenv('SUPABASE_URL', '')
+SUPABASE_KEY = os.getenv('SUPABASE_KEY', '')
+SUPABASE_ANON_KEY = os.getenv('SUPABASE_ANON_KEY', '')
+
 
